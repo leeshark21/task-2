@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApexPlanet - Interactive JS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header with Navigation and Hamburger -->
+    <header class="header">
+        <div class="logo">ApexPlanet<span>.</span></div>
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#stats" class="nav-link">Stats</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                <i class="fas fa-moon"></i>
+            </button>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="hero-content">
+                <h1>Interactive Vanilla JS Components</h1>
+                <p>Experience seamless interactions powered entirely by vanilla JavaScript. No libraries, pure performance.</p>
+                <button id="open-modal-btn" class="btn btn-primary">Discover More</button>
+            </div>
+        </section>
+
+        <!-- Stats Section (Animated Counters) -->
+        <section id="stats" class="stats section">
+            <div class="container">
+                <h2>Our Impact</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <i class="fas fa-users stat-icon"></i>
+                        <h3 class="counter" data-target="15000">0</h3>
+                        <p>Happy Users</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-code stat-icon"></i>
+                        <h3 class="counter" data-target="1250">0</h3>
+                        <p>Components Built</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-coffee stat-icon"></i>
+                        <h3 class="counter" data-target="4500">0</h3>
+                        <p>Cups of Coffee</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section (Image Carousel) -->
+        <section id="gallery" class="gallery section">
+            <div class="container">
+                <h2>Gallery Showcase</h2>
+                <div class="carousel-container">
+                    <div class="carousel-track" id="carousel-track">
+                        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&q=80" alt="Slide 1">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=80" alt="Slide 2">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&q=80" alt="Slide 3">
+                    </div>
+                    <button class="carousel-btn prev-btn" id="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="carousel-btn next-btn" id="next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section (Form Validation) -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2>Get in Touch</h2>
+                <form id="contact-form" class="form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe">
+                        <small class="error-msg"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com">
+                        <small class="error-msg"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone" placeholder="123-456-7890">
+                        <small class="error-msg"></small>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ApexPlanet Interactive. All rights reserved.</p>
+    </footer>
+
+    <!-- Floating Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Modal Popup -->
+    <div id="modal" class="modal-overlay">
+        <div class="modal-content">
+            <button id="close-modal-btn" class="close-btn"><i class="fas fa-times"></i></button>
+            <h2>Welcome to the Future!</h2>
+            <p>This modal was triggered via Vanilla JavaScript. It can be closed by clicking the 'X' button or by clicking outside this modal box.</p>
+            <button class="btn btn-primary" id="modal-action-btn">Awesome</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
